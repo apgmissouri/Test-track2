@@ -1,0 +1,2 @@
+Test Track V5.10 — development PWA
+Extract this ZIP. Upload index.html, manifest.webmanifest, sw.js, icon-192.png and icon-512.png to the root of apgmissouri/Test-track1 on main, replacing existing files. Commit. Wait for GitHub Pages deployment. Open https://apgmissouri.github.io/Test-track1/ in Chrome on Android, then menu > Install app or Add to Home screen. Existing icon reused. Geographic map requires internet; tile fallback available. Policy data is a July 2026 snapshot, employer policies unverified. Public GitHub Pages is not private. No backend added.
